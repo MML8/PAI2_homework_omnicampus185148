@@ -1,0 +1,36 @@
+{
+ "best": {
+  "A_exec": {
+   "level": 2,
+   "value": "te"
+  },
+  "B_policy": {
+   "level": 3,
+   "value": "ens"
+  },
+  "C_z": {
+   "level": 3,
+   "value": "0.004"
+  },
+  "D_y": {
+   "level": 3,
+   "value": "0.002"
+  },
+  "E_jam": {
+   "level": 2,
+   "value": "0.004"
+  },
+  "F_rec": {
+   "level": 3,
+   "value": "adm+retry"
+  },
+  "G_grip": {
+   "level": 2,
+   "value": "0.1"
+  }
+ },
+ "sn_mean": 9.058202228672277,
+ "sn_pred": 18.157612612480918,
+ "p_pred": 0.984946025678979,
+ "err_ms": 3.397790021336262
+}

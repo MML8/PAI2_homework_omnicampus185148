@@ -1,0 +1,26 @@
+{
+ "policy": "models/dagger3/step_012000",
+ "policy2": null,
+ "conds": {
+  "z3": {
+   "z_bias": 0.003
+  },
+  "z5": {
+   "z_bias": 0.005
+  },
+  "z4jam": {
+   "z_bias": 0.004,
+   "jam": true,
+   "f_jam": 5.0,
+   "jam_steps": 3,
+   "jam_dz": 0.006,
+   "back_m": 0.01
+  },
+  "z4adm": {
+   "z_bias": 0.004,
+   "ins_adm": true,
+   "k_ins": 0.0003,
+   "f_dead": 2.0
+  }
+ }
+}

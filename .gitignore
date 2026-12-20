@@ -1,0 +1,25 @@
+# data / large outputs
+data/
+outputs/logs/
+outputs/videos/*
+!outputs/videos/representative/
+*.npz
+# python
+.venv/
+__pycache__/
+*.pyc
+status/*.tmp
+models/
+outputs/search/*/demo/
+outputs/search/*/npz/
+outputs/search/smoke*/
+outputs/search/**/*.err
+outputs/search/**/*.log
+outputs/search/**/study.db
+report/draft.html
+!outputs/videos/final/
+outputs/videos/final/preview/
+
+# 公開用パッケージの出力と、個人情報の検査語（公開しない）
+dist/
+tools/private_words.txt

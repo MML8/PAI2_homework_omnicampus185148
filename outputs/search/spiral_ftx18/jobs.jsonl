@@ -1,0 +1,400 @@
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1000}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1000}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1000}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1000}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1001}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1001}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1001}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1001}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1002}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1002}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1002}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1002}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1003}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1003}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1003}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1003}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1004}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1004}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1004}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1004}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1005}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1005}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1005}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1005}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1006}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1006}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1006}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1006}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1007}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1007}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1007}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1007}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1008}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1008}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1008}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1008}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1009}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1009}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1009}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1009}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1010}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1010}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1010}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1010}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1011}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1011}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1011}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1011}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1012}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1012}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1012}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1012}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1013}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1013}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1013}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1013}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1014}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1014}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1014}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1014}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1015}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1015}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1015}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1015}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1016}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1016}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1016}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1016}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1017}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1017}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1017}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1017}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1018}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1018}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1018}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1018}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1019}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1019}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1019}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1019}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1020}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1020}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1020}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1020}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1021}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1021}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1021}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1021}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1022}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1022}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1022}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1022}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1023}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1023}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1023}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1023}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1024}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1024}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1024}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1024}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1025}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1025}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1025}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1025}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1026}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1026}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1026}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1026}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1027}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1027}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1027}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1027}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1028}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1028}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1028}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1028}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1029}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1029}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1029}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1029}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1030}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1030}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1030}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1030}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1031}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1031}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1031}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1031}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1032}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1032}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1032}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1032}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1033}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1033}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1033}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1033}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1034}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1034}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1034}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1034}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1035}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1035}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1035}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1035}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1036}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1036}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1036}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1036}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1037}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1037}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1037}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1037}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1038}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1038}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1038}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1038}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1039}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1039}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1039}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1039}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1040}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1040}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1040}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1040}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1041}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1041}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1041}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1041}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1042}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1042}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1042}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1042}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1043}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1043}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1043}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1043}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1044}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1044}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1044}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1044}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1045}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1045}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1045}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1045}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1046}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1046}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1046}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1046}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1047}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1047}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1047}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1047}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1048}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1048}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1048}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1048}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1049}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1049}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1049}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1049}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1050}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1050}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1050}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1050}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1051}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1051}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1051}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1051}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1052}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1052}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1052}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1052}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1053}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1053}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1053}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1053}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1054}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1054}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1054}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1054}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1055}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1055}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1055}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1055}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1056}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1056}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1056}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1056}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1057}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1057}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1057}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1057}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1058}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1058}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1058}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1058}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1059}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1059}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1059}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1059}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1060}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1060}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1060}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1060}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1061}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1061}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1061}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1061}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1062}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1062}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1062}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1062}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1063}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1063}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1063}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1063}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1064}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1064}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1064}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1064}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1065}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1065}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1065}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1065}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1066}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1066}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1066}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1066}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1067}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1067}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1067}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1067}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1068}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1068}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1068}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1068}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1069}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1069}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1069}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1069}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1070}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1070}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1070}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1070}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1071}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1071}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1071}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1071}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1072}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1072}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1072}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1072}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1073}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1073}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1073}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1073}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1074}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1074}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1074}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1074}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1075}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1075}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1075}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1075}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1076}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1076}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1076}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1076}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1077}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1077}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1077}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1077}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1078}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1078}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1078}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1078}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1079}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1079}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1079}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1079}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1080}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1080}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1080}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1080}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1081}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1081}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1081}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1081}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1082}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1082}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1082}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1082}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1083}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1083}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1083}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1083}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1084}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1084}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1084}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1084}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1085}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1085}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1085}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1085}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1086}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1086}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1086}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1086}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1087}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1087}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1087}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1087}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1088}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1088}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1088}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1088}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1089}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1089}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1089}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1089}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1090}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1090}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1090}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1090}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1091}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1091}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1091}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1091}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1092}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1092}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1092}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1092}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1093}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1093}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1093}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1093}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1094}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1094}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1094}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1094}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1095}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1095}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1095}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1095}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1096}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1096}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1096}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1096}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1097}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1097}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1097}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1097}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1098}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1098}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1098}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1098}
+{"cond": "sp2", "params": {"spiral_amp": 0.002}, "seed": 1099}
+{"cond": "sp4", "params": {"spiral_amp": 0.004}, "seed": 1099}
+{"cond": "sp6", "params": {"spiral_amp": 0.006}, "seed": 1099}
+{"cond": "sp4f", "params": {"spiral_amp": 0.004, "spiral_hz": 4.0}, "seed": 1099}

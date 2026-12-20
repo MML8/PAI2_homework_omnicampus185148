@@ -1,0 +1,19 @@
+{
+ "policy": "models/dagger1/step_012000",
+ "policy2": "models/dagger3/step_012000",
+ "conds": {
+  "ens": {},
+  "ens_te": {
+   "exec": "te"
+  },
+  "best": {
+   "exec": "te",
+   "jam": true,
+   "f_jam": 5.0,
+   "jam_steps": 3,
+   "back_m": 0.01,
+   "jam_dz": 0.004,
+   "grip_off_r": 0.1
+  }
+ }
+}

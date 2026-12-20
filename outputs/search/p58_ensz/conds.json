@@ -1,0 +1,13 @@
+{
+ "policy": "models/dagger1/step_012000",
+ "policy2": "models/dagger3/step_012000",
+ "conds": {
+  "ens": {},
+  "ens_z3": {
+   "z_bias": 0.003
+  },
+  "ens_z5": {
+   "z_bias": 0.005
+  }
+ }
+}

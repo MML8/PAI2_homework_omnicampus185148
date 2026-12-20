@@ -1,0 +1,500 @@
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1000}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1000}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1000}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1000}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1000}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1001}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1001}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1001}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1001}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1001}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1002}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1002}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1002}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1002}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1002}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1003}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1003}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1003}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1003}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1003}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1004}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1004}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1004}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1004}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1004}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1005}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1005}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1005}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1005}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1005}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1006}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1006}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1006}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1006}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1006}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1007}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1007}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1007}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1007}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1007}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1008}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1008}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1008}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1008}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1008}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1009}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1009}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1009}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1009}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1009}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1010}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1010}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1010}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1010}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1010}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1011}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1011}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1011}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1011}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1011}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1012}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1012}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1012}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1012}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1012}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1013}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1013}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1013}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1013}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1013}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1014}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1014}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1014}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1014}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1014}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1015}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1015}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1015}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1015}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1015}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1016}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1016}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1016}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1016}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1016}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1017}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1017}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1017}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1017}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1017}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1018}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1018}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1018}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1018}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1018}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1019}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1019}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1019}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1019}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1019}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1020}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1020}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1020}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1020}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1020}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1021}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1021}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1021}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1021}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1021}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1022}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1022}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1022}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1022}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1022}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1023}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1023}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1023}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1023}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1023}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1024}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1024}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1024}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1024}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1024}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1025}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1025}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1025}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1025}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1025}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1026}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1026}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1026}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1026}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1026}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1027}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1027}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1027}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1027}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1027}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1028}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1028}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1028}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1028}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1028}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1029}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1029}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1029}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1029}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1029}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1030}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1030}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1030}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1030}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1030}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1031}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1031}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1031}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1031}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1031}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1032}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1032}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1032}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1032}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1032}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1033}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1033}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1033}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1033}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1033}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1034}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1034}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1034}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1034}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1034}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1035}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1035}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1035}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1035}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1035}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1036}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1036}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1036}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1036}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1036}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1037}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1037}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1037}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1037}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1037}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1038}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1038}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1038}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1038}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1038}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1039}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1039}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1039}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1039}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1039}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1040}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1040}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1040}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1040}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1040}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1041}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1041}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1041}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1041}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1041}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1042}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1042}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1042}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1042}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1042}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1043}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1043}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1043}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1043}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1043}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1044}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1044}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1044}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1044}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1044}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1045}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1045}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1045}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1045}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1045}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1046}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1046}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1046}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1046}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1046}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1047}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1047}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1047}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1047}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1047}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1048}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1048}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1048}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1048}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1048}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1049}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1049}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1049}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1049}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1049}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1050}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1050}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1050}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1050}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1050}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1051}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1051}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1051}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1051}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1051}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1052}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1052}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1052}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1052}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1052}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1053}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1053}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1053}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1053}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1053}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1054}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1054}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1054}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1054}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1054}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1055}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1055}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1055}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1055}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1055}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1056}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1056}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1056}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1056}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1056}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1057}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1057}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1057}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1057}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1057}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1058}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1058}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1058}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1058}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1058}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1059}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1059}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1059}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1059}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1059}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1060}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1060}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1060}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1060}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1060}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1061}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1061}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1061}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1061}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1061}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1062}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1062}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1062}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1062}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1062}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1063}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1063}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1063}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1063}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1063}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1064}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1064}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1064}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1064}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1064}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1065}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1065}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1065}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1065}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1065}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1066}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1066}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1066}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1066}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1066}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1067}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1067}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1067}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1067}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1067}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1068}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1068}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1068}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1068}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1068}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1069}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1069}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1069}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1069}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1069}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1070}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1070}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1070}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1070}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1070}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1071}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1071}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1071}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1071}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1071}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1072}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1072}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1072}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1072}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1072}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1073}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1073}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1073}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1073}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1073}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1074}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1074}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1074}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1074}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1074}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1075}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1075}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1075}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1075}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1075}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1076}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1076}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1076}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1076}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1076}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1077}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1077}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1077}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1077}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1077}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1078}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1078}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1078}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1078}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1078}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1079}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1079}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1079}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1079}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1079}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1080}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1080}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1080}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1080}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1080}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1081}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1081}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1081}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1081}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1081}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1082}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1082}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1082}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1082}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1082}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1083}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1083}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1083}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1083}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1083}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1084}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1084}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1084}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1084}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1084}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1085}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1085}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1085}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1085}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1085}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1086}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1086}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1086}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1086}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1086}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1087}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1087}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1087}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1087}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1087}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1088}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1088}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1088}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1088}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1088}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1089}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1089}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1089}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1089}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1089}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1090}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1090}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1090}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1090}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1090}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1091}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1091}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1091}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1091}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1091}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1092}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1092}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1092}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1092}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1092}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1093}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1093}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1093}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1093}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1093}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1094}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1094}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1094}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1094}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1094}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1095}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1095}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1095}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1095}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1095}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1096}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1096}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1096}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1096}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1096}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1097}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1097}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1097}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1097}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1097}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1098}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1098}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1098}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1098}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1098}
+{"cond": "y2", "params": {"y_bias": 0.002}, "seed": 1099}
+{"cond": "y4", "params": {"y_bias": 0.004}, "seed": 1099}
+{"cond": "y6", "params": {"y_bias": 0.006}, "seed": 1099}
+{"cond": "y4jam", "params": {"y_bias": 0.004, "jam": true, "f_jam": 5.0, "jam_steps": 3, "jam_dz": 0.006, "back_m": 0.01}, "seed": 1099}
+{"cond": "y4adm", "params": {"y_bias": 0.004, "ins_adm": true, "k_ins": 0.0003, "f_dead": 2.0}, "seed": 1099}

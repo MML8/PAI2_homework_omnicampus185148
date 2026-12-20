@@ -1,0 +1,6 @@
+{"success": false, "max_reward": 3, "steps": 400, "first_ge": [184, 184, 329, -1], "n_retry": 0, "adm_steps": 0, "spiral_steps": 0, "cond": "pol", "seed": 1000, "sec": 10.5}
+{"success": false, "max_reward": 3, "steps": 400, "first_ge": [178, 178, 322, -1], "n_retry": 0, "adm_steps": 0, "spiral_steps": 0, "cond": "pol", "seed": 1004, "sec": 7.95}
+{"success": false, "max_reward": 3, "steps": 400, "first_ge": [186, 187, 317, -1], "n_retry": 0, "adm_steps": 0, "spiral_steps": 0, "cond": "pol", "seed": 1008, "sec": 7.9}
+{"success": false, "max_reward": 3, "steps": 400, "first_ge": [189, 189, 355, -1], "n_retry": 0, "adm_steps": 0, "spiral_steps": 0, "cond": "pol", "seed": 1012, "sec": 7.85}
+{"success": false, "max_reward": 3, "steps": 400, "first_ge": [186, 186, 319, -1], "n_retry": 0, "adm_steps": 0, "spiral_steps": 0, "cond": "pol", "seed": 1016, "sec": 7.78}
+{"success": false, "max_reward": 3, "steps": 400, "first_ge": [170, 170, 312, -1], "n_retry": 0, "adm_steps": 0, "spiral_steps": 0, "cond": "pol", "seed": 1020, "sec": 7.85}

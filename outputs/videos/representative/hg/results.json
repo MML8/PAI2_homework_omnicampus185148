@@ -1,0 +1,41 @@
+{
+ "policy": "models/dagger3/step_012000",
+ "conds": {
+  "pol": {},
+  "z3": {
+   "z_bias": 0.003
+  }
+ },
+ "results": {
+  "pol_1007": {
+   "success": false,
+   "max_reward": 3,
+   "steps": 400
+  },
+  "z3_1007": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 328
+  },
+  "pol_1008": {
+   "success": false,
+   "max_reward": 3,
+   "steps": 400
+  },
+  "z3_1008": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 335
+  },
+  "pol_1003": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 333
+  },
+  "z3_1003": {
+   "success": false,
+   "max_reward": 3,
+   "steps": 400
+  }
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "orig_5000": {
+  "success": false,
+  "max_reward": 1,
+  "steps": 400
+ },
+ "orig_5001": {
+  "success": false,
+  "max_reward": 3,
+  "steps": 400
+ },
+ "orig_5006": {
+  "success": false,
+  "max_reward": 3,
+  "steps": 400
+ },
+ "dagger1_5000": {
+  "success": true,
+  "max_reward": 4,
+  "steps": 325
+ },
+ "dagger1_5001": {
+  "success": true,
+  "max_reward": 4,
+  "steps": 332
+ },
+ "dagger1_5006": {
+  "success": false,
+  "max_reward": 3,
+  "steps": 400
+ }
+}

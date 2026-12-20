@@ -1,0 +1,7 @@
+base,cond,gain,loss,p
+pol,ens,60,9,2.244e-10
+pol,ens_te,65,12,5.918e-10
+pol,best,63,12,1.694e-09
+ens,ens_te,13,11,0.8388
+ens,best,12,12,1
+ens_te,best,0,2,0.5

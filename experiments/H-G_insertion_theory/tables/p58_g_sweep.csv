@@ -1,0 +1,16 @@
+model,src,cond,label,kind,n,success,rate,lo,hi
+DAgger第3回,calib_dagger3,pol,方策のみ,base,100,71,71.00,61.46,78.99
+DAgger第3回,g2_dagger3,z3,位置補正 下 3mm,g1,100,86,86.00,77.86,91.47
+DAgger第3回,g1_dagger3,z4,位置補正 下 4mm,g1,100,85,85.00,76.72,90.69
+DAgger第3回,g2_dagger3,z5,位置補正 下 5mm,g1,100,82,82.00,73.33,88.30
+DAgger第3回,g1_dagger3,z6,位置補正 下 6mm,g1,100,84,84.00,75.58,89.90
+DAgger第3回,g1_dagger3,z8,位置補正 下 8mm,g1,100,80,80.00,71.12,86.66
+DAgger第3回,g1_dagger3,z10,位置補正 下 10mm,g1,100,73,73.00,63.57,80.73
+DAgger第3回,g2_dagger3,z4adm,位置補正 4mm＋挿入時アドミッタンス,g2,100,74,74.00,64.63,81.60
+DAgger第3回,g2_dagger3,z4jam,位置補正 4mm＋再挿入動作,g3,100,86,86.00,77.86,91.47
+DAgger第1回,calib_dagger1,pol,方策のみ,base,100,74,74.00,64.63,81.60
+DAgger第1回,g2_dagger1,y2,位置補正 横 2mm,g1,100,86,86.00,77.86,91.47
+DAgger第1回,g2_dagger1,y4,位置補正 横 4mm,g1,100,61,61.00,51.20,69.98
+DAgger第1回,g2_dagger1,y6,位置補正 横 6mm,g1,100,49,49.00,39.42,58.65
+DAgger第1回,g2_dagger1,y4adm,位置補正 横4mm＋挿入時アドミッタンス,g2,100,55,55.00,45.24,64.39
+DAgger第1回,g2_dagger1,y4jam,位置補正 横4mm＋再挿入動作,g3,100,63,63.00,53.22,71.82

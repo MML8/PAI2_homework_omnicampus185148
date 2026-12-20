@@ -1,0 +1,36 @@
+{
+ "n_seed": 100,
+ "mean_SN": -8.12919647311178,
+ "strong_factors": [
+  "B_exec",
+  "E_h_min"
+ ],
+ "opt_levels": {
+  "A_retry": true,
+  "B_exec": "chunk100",
+  "C_f_lim": 10.0,
+  "D_k_adm": 0.0002,
+  "E_h_min": 0.008,
+  "F_grip_r": 0.15,
+  "G_grip_l": 0.0,
+  "H_spiral": 0.0
+ },
+ "opt_params": {
+  "adm": true,
+  "retry": true,
+  "f_lim": 10.0,
+  "k_adm": 0.0002,
+  "h_min": 0.008,
+  "grip_off_r": 0.15,
+  "grip_off_l": 0.0,
+  "spiral_amp": 0.0,
+  "exec": "chunk",
+  "n_act": 100
+ },
+ "pred_SN": -6.4296786349956765,
+ "pred_p": 0.18535368820880468,
+ "base_p": 0.16,
+ "he_p": 0.2,
+ "best_row": "L01",
+ "best_row_p": 0.19
+}

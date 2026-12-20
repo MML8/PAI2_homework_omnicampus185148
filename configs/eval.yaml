@@ -1,0 +1,26 @@
+# 評価設定（乱数シード・試行数・チェックポイントを集約）
+policy_repo: lerobot/act_aloha_sim_insertion_human
+env_id: gym_aloha/AlohaInsertion-v0
+obs_type: pixels_agent_pos
+max_steps: 400          # 50Hz × 8秒（学習済みACTの episode_length に一致）
+fps: 50
+device: cuda
+torch_seed: 0
+# エピソード i の環境シード = seed_base + i（初期配置は seed で完全に決まる）
+seed_base: 0
+n_trial: 10             # P2 試走
+n_pilot: 20             # P3 パイロット
+n_main: 300             # P3 本番
+# H-C の予測時刻（秒）
+checkpoints_s: [2, 3, 4, 5, 6, 7]  # 7s は挿入フェーズ（peg–socket 接触の中央値 6.1s）を見るため P5 で追加
+video:
+  save_all: true        # 300本すべて保存（data/ 側、gitignore）
+  fps: 50
+# H-C 失敗予測（P5）
+predict:
+  cv_splits: 5          # エピソード単位の層化K分割
+  cv_repeats: 5         # 分割を変えて繰り返す回数
+  seed: 0
+  fpr_max: 0.10         # 誤報率（成功を失敗と誤警報する率）の上限
+  force_clip_n: 1000.0  # 接触力スパイク（1e4〜1e5 N の単発値）をこの値で頭打ちにしてから log1p
+  window_s: 1.0         # 直近窓の長さ

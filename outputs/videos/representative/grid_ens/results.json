@@ -1,0 +1,66 @@
+{
+ "policy": "models/dagger1/step_012000",
+ "policy2": "models/dagger3/step_012000",
+ "results": {
+  "8000": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 323
+  },
+  "8001": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 331
+  },
+  "8002": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 331
+  },
+  "8003": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 326
+  },
+  "8004": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 323
+  },
+  "8005": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 329
+  },
+  "8006": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 330
+  },
+  "8007": {
+   "success": false,
+   "max_reward": 2,
+   "steps": 400
+  },
+  "8008": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 324
+  },
+  "8009": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 332
+  },
+  "8010": {
+   "success": true,
+   "max_reward": 4,
+   "steps": 328
+  },
+  "8011": {
+   "success": false,
+   "max_reward": 1,
+   "steps": 400
+  }
+ }
+}

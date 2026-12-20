@@ -1,0 +1,900 @@
+{"cond": "ens", "params": {}, "seed": 8000}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8000}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8000}
+{"cond": "ens", "params": {}, "seed": 8001}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8001}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8001}
+{"cond": "ens", "params": {}, "seed": 8002}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8002}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8002}
+{"cond": "ens", "params": {}, "seed": 8003}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8003}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8003}
+{"cond": "ens", "params": {}, "seed": 8004}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8004}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8004}
+{"cond": "ens", "params": {}, "seed": 8005}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8005}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8005}
+{"cond": "ens", "params": {}, "seed": 8006}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8006}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8006}
+{"cond": "ens", "params": {}, "seed": 8007}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8007}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8007}
+{"cond": "ens", "params": {}, "seed": 8008}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8008}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8008}
+{"cond": "ens", "params": {}, "seed": 8009}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8009}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8009}
+{"cond": "ens", "params": {}, "seed": 8010}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8010}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8010}
+{"cond": "ens", "params": {}, "seed": 8011}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8011}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8011}
+{"cond": "ens", "params": {}, "seed": 8012}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8012}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8012}
+{"cond": "ens", "params": {}, "seed": 8013}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8013}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8013}
+{"cond": "ens", "params": {}, "seed": 8014}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8014}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8014}
+{"cond": "ens", "params": {}, "seed": 8015}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8015}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8015}
+{"cond": "ens", "params": {}, "seed": 8016}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8016}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8016}
+{"cond": "ens", "params": {}, "seed": 8017}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8017}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8017}
+{"cond": "ens", "params": {}, "seed": 8018}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8018}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8018}
+{"cond": "ens", "params": {}, "seed": 8019}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8019}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8019}
+{"cond": "ens", "params": {}, "seed": 8020}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8020}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8020}
+{"cond": "ens", "params": {}, "seed": 8021}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8021}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8021}
+{"cond": "ens", "params": {}, "seed": 8022}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8022}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8022}
+{"cond": "ens", "params": {}, "seed": 8023}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8023}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8023}
+{"cond": "ens", "params": {}, "seed": 8024}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8024}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8024}
+{"cond": "ens", "params": {}, "seed": 8025}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8025}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8025}
+{"cond": "ens", "params": {}, "seed": 8026}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8026}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8026}
+{"cond": "ens", "params": {}, "seed": 8027}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8027}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8027}
+{"cond": "ens", "params": {}, "seed": 8028}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8028}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8028}
+{"cond": "ens", "params": {}, "seed": 8029}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8029}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8029}
+{"cond": "ens", "params": {}, "seed": 8030}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8030}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8030}
+{"cond": "ens", "params": {}, "seed": 8031}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8031}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8031}
+{"cond": "ens", "params": {}, "seed": 8032}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8032}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8032}
+{"cond": "ens", "params": {}, "seed": 8033}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8033}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8033}
+{"cond": "ens", "params": {}, "seed": 8034}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8034}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8034}
+{"cond": "ens", "params": {}, "seed": 8035}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8035}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8035}
+{"cond": "ens", "params": {}, "seed": 8036}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8036}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8036}
+{"cond": "ens", "params": {}, "seed": 8037}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8037}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8037}
+{"cond": "ens", "params": {}, "seed": 8038}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8038}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8038}
+{"cond": "ens", "params": {}, "seed": 8039}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8039}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8039}
+{"cond": "ens", "params": {}, "seed": 8040}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8040}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8040}
+{"cond": "ens", "params": {}, "seed": 8041}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8041}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8041}
+{"cond": "ens", "params": {}, "seed": 8042}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8042}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8042}
+{"cond": "ens", "params": {}, "seed": 8043}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8043}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8043}
+{"cond": "ens", "params": {}, "seed": 8044}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8044}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8044}
+{"cond": "ens", "params": {}, "seed": 8045}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8045}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8045}
+{"cond": "ens", "params": {}, "seed": 8046}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8046}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8046}
+{"cond": "ens", "params": {}, "seed": 8047}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8047}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8047}
+{"cond": "ens", "params": {}, "seed": 8048}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8048}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8048}
+{"cond": "ens", "params": {}, "seed": 8049}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8049}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8049}
+{"cond": "ens", "params": {}, "seed": 8050}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8050}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8050}
+{"cond": "ens", "params": {}, "seed": 8051}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8051}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8051}
+{"cond": "ens", "params": {}, "seed": 8052}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8052}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8052}
+{"cond": "ens", "params": {}, "seed": 8053}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8053}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8053}
+{"cond": "ens", "params": {}, "seed": 8054}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8054}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8054}
+{"cond": "ens", "params": {}, "seed": 8055}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8055}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8055}
+{"cond": "ens", "params": {}, "seed": 8056}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8056}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8056}
+{"cond": "ens", "params": {}, "seed": 8057}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8057}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8057}
+{"cond": "ens", "params": {}, "seed": 8058}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8058}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8058}
+{"cond": "ens", "params": {}, "seed": 8059}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8059}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8059}
+{"cond": "ens", "params": {}, "seed": 8060}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8060}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8060}
+{"cond": "ens", "params": {}, "seed": 8061}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8061}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8061}
+{"cond": "ens", "params": {}, "seed": 8062}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8062}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8062}
+{"cond": "ens", "params": {}, "seed": 8063}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8063}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8063}
+{"cond": "ens", "params": {}, "seed": 8064}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8064}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8064}
+{"cond": "ens", "params": {}, "seed": 8065}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8065}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8065}
+{"cond": "ens", "params": {}, "seed": 8066}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8066}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8066}
+{"cond": "ens", "params": {}, "seed": 8067}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8067}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8067}
+{"cond": "ens", "params": {}, "seed": 8068}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8068}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8068}
+{"cond": "ens", "params": {}, "seed": 8069}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8069}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8069}
+{"cond": "ens", "params": {}, "seed": 8070}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8070}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8070}
+{"cond": "ens", "params": {}, "seed": 8071}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8071}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8071}
+{"cond": "ens", "params": {}, "seed": 8072}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8072}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8072}
+{"cond": "ens", "params": {}, "seed": 8073}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8073}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8073}
+{"cond": "ens", "params": {}, "seed": 8074}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8074}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8074}
+{"cond": "ens", "params": {}, "seed": 8075}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8075}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8075}
+{"cond": "ens", "params": {}, "seed": 8076}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8076}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8076}
+{"cond": "ens", "params": {}, "seed": 8077}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8077}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8077}
+{"cond": "ens", "params": {}, "seed": 8078}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8078}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8078}
+{"cond": "ens", "params": {}, "seed": 8079}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8079}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8079}
+{"cond": "ens", "params": {}, "seed": 8080}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8080}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8080}
+{"cond": "ens", "params": {}, "seed": 8081}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8081}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8081}
+{"cond": "ens", "params": {}, "seed": 8082}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8082}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8082}
+{"cond": "ens", "params": {}, "seed": 8083}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8083}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8083}
+{"cond": "ens", "params": {}, "seed": 8084}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8084}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8084}
+{"cond": "ens", "params": {}, "seed": 8085}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8085}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8085}
+{"cond": "ens", "params": {}, "seed": 8086}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8086}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8086}
+{"cond": "ens", "params": {}, "seed": 8087}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8087}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8087}
+{"cond": "ens", "params": {}, "seed": 8088}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8088}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8088}
+{"cond": "ens", "params": {}, "seed": 8089}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8089}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8089}
+{"cond": "ens", "params": {}, "seed": 8090}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8090}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8090}
+{"cond": "ens", "params": {}, "seed": 8091}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8091}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8091}
+{"cond": "ens", "params": {}, "seed": 8092}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8092}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8092}
+{"cond": "ens", "params": {}, "seed": 8093}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8093}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8093}
+{"cond": "ens", "params": {}, "seed": 8094}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8094}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8094}
+{"cond": "ens", "params": {}, "seed": 8095}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8095}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8095}
+{"cond": "ens", "params": {}, "seed": 8096}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8096}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8096}
+{"cond": "ens", "params": {}, "seed": 8097}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8097}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8097}
+{"cond": "ens", "params": {}, "seed": 8098}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8098}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8098}
+{"cond": "ens", "params": {}, "seed": 8099}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8099}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8099}
+{"cond": "ens", "params": {}, "seed": 8100}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8100}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8100}
+{"cond": "ens", "params": {}, "seed": 8101}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8101}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8101}
+{"cond": "ens", "params": {}, "seed": 8102}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8102}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8102}
+{"cond": "ens", "params": {}, "seed": 8103}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8103}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8103}
+{"cond": "ens", "params": {}, "seed": 8104}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8104}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8104}
+{"cond": "ens", "params": {}, "seed": 8105}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8105}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8105}
+{"cond": "ens", "params": {}, "seed": 8106}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8106}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8106}
+{"cond": "ens", "params": {}, "seed": 8107}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8107}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8107}
+{"cond": "ens", "params": {}, "seed": 8108}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8108}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8108}
+{"cond": "ens", "params": {}, "seed": 8109}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8109}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8109}
+{"cond": "ens", "params": {}, "seed": 8110}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8110}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8110}
+{"cond": "ens", "params": {}, "seed": 8111}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8111}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8111}
+{"cond": "ens", "params": {}, "seed": 8112}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8112}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8112}
+{"cond": "ens", "params": {}, "seed": 8113}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8113}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8113}
+{"cond": "ens", "params": {}, "seed": 8114}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8114}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8114}
+{"cond": "ens", "params": {}, "seed": 8115}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8115}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8115}
+{"cond": "ens", "params": {}, "seed": 8116}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8116}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8116}
+{"cond": "ens", "params": {}, "seed": 8117}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8117}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8117}
+{"cond": "ens", "params": {}, "seed": 8118}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8118}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8118}
+{"cond": "ens", "params": {}, "seed": 8119}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8119}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8119}
+{"cond": "ens", "params": {}, "seed": 8120}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8120}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8120}
+{"cond": "ens", "params": {}, "seed": 8121}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8121}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8121}
+{"cond": "ens", "params": {}, "seed": 8122}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8122}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8122}
+{"cond": "ens", "params": {}, "seed": 8123}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8123}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8123}
+{"cond": "ens", "params": {}, "seed": 8124}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8124}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8124}
+{"cond": "ens", "params": {}, "seed": 8125}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8125}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8125}
+{"cond": "ens", "params": {}, "seed": 8126}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8126}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8126}
+{"cond": "ens", "params": {}, "seed": 8127}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8127}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8127}
+{"cond": "ens", "params": {}, "seed": 8128}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8128}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8128}
+{"cond": "ens", "params": {}, "seed": 8129}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8129}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8129}
+{"cond": "ens", "params": {}, "seed": 8130}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8130}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8130}
+{"cond": "ens", "params": {}, "seed": 8131}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8131}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8131}
+{"cond": "ens", "params": {}, "seed": 8132}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8132}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8132}
+{"cond": "ens", "params": {}, "seed": 8133}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8133}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8133}
+{"cond": "ens", "params": {}, "seed": 8134}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8134}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8134}
+{"cond": "ens", "params": {}, "seed": 8135}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8135}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8135}
+{"cond": "ens", "params": {}, "seed": 8136}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8136}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8136}
+{"cond": "ens", "params": {}, "seed": 8137}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8137}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8137}
+{"cond": "ens", "params": {}, "seed": 8138}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8138}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8138}
+{"cond": "ens", "params": {}, "seed": 8139}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8139}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8139}
+{"cond": "ens", "params": {}, "seed": 8140}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8140}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8140}
+{"cond": "ens", "params": {}, "seed": 8141}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8141}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8141}
+{"cond": "ens", "params": {}, "seed": 8142}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8142}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8142}
+{"cond": "ens", "params": {}, "seed": 8143}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8143}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8143}
+{"cond": "ens", "params": {}, "seed": 8144}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8144}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8144}
+{"cond": "ens", "params": {}, "seed": 8145}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8145}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8145}
+{"cond": "ens", "params": {}, "seed": 8146}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8146}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8146}
+{"cond": "ens", "params": {}, "seed": 8147}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8147}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8147}
+{"cond": "ens", "params": {}, "seed": 8148}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8148}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8148}
+{"cond": "ens", "params": {}, "seed": 8149}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8149}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8149}
+{"cond": "ens", "params": {}, "seed": 8150}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8150}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8150}
+{"cond": "ens", "params": {}, "seed": 8151}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8151}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8151}
+{"cond": "ens", "params": {}, "seed": 8152}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8152}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8152}
+{"cond": "ens", "params": {}, "seed": 8153}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8153}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8153}
+{"cond": "ens", "params": {}, "seed": 8154}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8154}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8154}
+{"cond": "ens", "params": {}, "seed": 8155}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8155}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8155}
+{"cond": "ens", "params": {}, "seed": 8156}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8156}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8156}
+{"cond": "ens", "params": {}, "seed": 8157}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8157}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8157}
+{"cond": "ens", "params": {}, "seed": 8158}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8158}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8158}
+{"cond": "ens", "params": {}, "seed": 8159}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8159}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8159}
+{"cond": "ens", "params": {}, "seed": 8160}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8160}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8160}
+{"cond": "ens", "params": {}, "seed": 8161}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8161}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8161}
+{"cond": "ens", "params": {}, "seed": 8162}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8162}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8162}
+{"cond": "ens", "params": {}, "seed": 8163}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8163}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8163}
+{"cond": "ens", "params": {}, "seed": 8164}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8164}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8164}
+{"cond": "ens", "params": {}, "seed": 8165}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8165}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8165}
+{"cond": "ens", "params": {}, "seed": 8166}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8166}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8166}
+{"cond": "ens", "params": {}, "seed": 8167}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8167}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8167}
+{"cond": "ens", "params": {}, "seed": 8168}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8168}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8168}
+{"cond": "ens", "params": {}, "seed": 8169}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8169}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8169}
+{"cond": "ens", "params": {}, "seed": 8170}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8170}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8170}
+{"cond": "ens", "params": {}, "seed": 8171}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8171}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8171}
+{"cond": "ens", "params": {}, "seed": 8172}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8172}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8172}
+{"cond": "ens", "params": {}, "seed": 8173}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8173}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8173}
+{"cond": "ens", "params": {}, "seed": 8174}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8174}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8174}
+{"cond": "ens", "params": {}, "seed": 8175}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8175}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8175}
+{"cond": "ens", "params": {}, "seed": 8176}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8176}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8176}
+{"cond": "ens", "params": {}, "seed": 8177}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8177}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8177}
+{"cond": "ens", "params": {}, "seed": 8178}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8178}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8178}
+{"cond": "ens", "params": {}, "seed": 8179}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8179}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8179}
+{"cond": "ens", "params": {}, "seed": 8180}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8180}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8180}
+{"cond": "ens", "params": {}, "seed": 8181}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8181}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8181}
+{"cond": "ens", "params": {}, "seed": 8182}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8182}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8182}
+{"cond": "ens", "params": {}, "seed": 8183}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8183}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8183}
+{"cond": "ens", "params": {}, "seed": 8184}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8184}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8184}
+{"cond": "ens", "params": {}, "seed": 8185}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8185}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8185}
+{"cond": "ens", "params": {}, "seed": 8186}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8186}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8186}
+{"cond": "ens", "params": {}, "seed": 8187}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8187}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8187}
+{"cond": "ens", "params": {}, "seed": 8188}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8188}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8188}
+{"cond": "ens", "params": {}, "seed": 8189}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8189}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8189}
+{"cond": "ens", "params": {}, "seed": 8190}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8190}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8190}
+{"cond": "ens", "params": {}, "seed": 8191}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8191}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8191}
+{"cond": "ens", "params": {}, "seed": 8192}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8192}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8192}
+{"cond": "ens", "params": {}, "seed": 8193}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8193}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8193}
+{"cond": "ens", "params": {}, "seed": 8194}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8194}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8194}
+{"cond": "ens", "params": {}, "seed": 8195}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8195}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8195}
+{"cond": "ens", "params": {}, "seed": 8196}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8196}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8196}
+{"cond": "ens", "params": {}, "seed": 8197}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8197}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8197}
+{"cond": "ens", "params": {}, "seed": 8198}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8198}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8198}
+{"cond": "ens", "params": {}, "seed": 8199}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8199}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8199}
+{"cond": "ens", "params": {}, "seed": 8200}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8200}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8200}
+{"cond": "ens", "params": {}, "seed": 8201}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8201}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8201}
+{"cond": "ens", "params": {}, "seed": 8202}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8202}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8202}
+{"cond": "ens", "params": {}, "seed": 8203}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8203}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8203}
+{"cond": "ens", "params": {}, "seed": 8204}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8204}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8204}
+{"cond": "ens", "params": {}, "seed": 8205}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8205}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8205}
+{"cond": "ens", "params": {}, "seed": 8206}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8206}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8206}
+{"cond": "ens", "params": {}, "seed": 8207}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8207}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8207}
+{"cond": "ens", "params": {}, "seed": 8208}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8208}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8208}
+{"cond": "ens", "params": {}, "seed": 8209}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8209}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8209}
+{"cond": "ens", "params": {}, "seed": 8210}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8210}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8210}
+{"cond": "ens", "params": {}, "seed": 8211}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8211}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8211}
+{"cond": "ens", "params": {}, "seed": 8212}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8212}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8212}
+{"cond": "ens", "params": {}, "seed": 8213}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8213}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8213}
+{"cond": "ens", "params": {}, "seed": 8214}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8214}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8214}
+{"cond": "ens", "params": {}, "seed": 8215}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8215}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8215}
+{"cond": "ens", "params": {}, "seed": 8216}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8216}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8216}
+{"cond": "ens", "params": {}, "seed": 8217}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8217}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8217}
+{"cond": "ens", "params": {}, "seed": 8218}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8218}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8218}
+{"cond": "ens", "params": {}, "seed": 8219}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8219}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8219}
+{"cond": "ens", "params": {}, "seed": 8220}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8220}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8220}
+{"cond": "ens", "params": {}, "seed": 8221}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8221}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8221}
+{"cond": "ens", "params": {}, "seed": 8222}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8222}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8222}
+{"cond": "ens", "params": {}, "seed": 8223}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8223}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8223}
+{"cond": "ens", "params": {}, "seed": 8224}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8224}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8224}
+{"cond": "ens", "params": {}, "seed": 8225}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8225}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8225}
+{"cond": "ens", "params": {}, "seed": 8226}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8226}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8226}
+{"cond": "ens", "params": {}, "seed": 8227}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8227}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8227}
+{"cond": "ens", "params": {}, "seed": 8228}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8228}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8228}
+{"cond": "ens", "params": {}, "seed": 8229}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8229}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8229}
+{"cond": "ens", "params": {}, "seed": 8230}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8230}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8230}
+{"cond": "ens", "params": {}, "seed": 8231}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8231}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8231}
+{"cond": "ens", "params": {}, "seed": 8232}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8232}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8232}
+{"cond": "ens", "params": {}, "seed": 8233}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8233}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8233}
+{"cond": "ens", "params": {}, "seed": 8234}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8234}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8234}
+{"cond": "ens", "params": {}, "seed": 8235}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8235}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8235}
+{"cond": "ens", "params": {}, "seed": 8236}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8236}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8236}
+{"cond": "ens", "params": {}, "seed": 8237}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8237}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8237}
+{"cond": "ens", "params": {}, "seed": 8238}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8238}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8238}
+{"cond": "ens", "params": {}, "seed": 8239}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8239}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8239}
+{"cond": "ens", "params": {}, "seed": 8240}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8240}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8240}
+{"cond": "ens", "params": {}, "seed": 8241}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8241}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8241}
+{"cond": "ens", "params": {}, "seed": 8242}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8242}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8242}
+{"cond": "ens", "params": {}, "seed": 8243}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8243}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8243}
+{"cond": "ens", "params": {}, "seed": 8244}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8244}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8244}
+{"cond": "ens", "params": {}, "seed": 8245}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8245}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8245}
+{"cond": "ens", "params": {}, "seed": 8246}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8246}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8246}
+{"cond": "ens", "params": {}, "seed": 8247}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8247}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8247}
+{"cond": "ens", "params": {}, "seed": 8248}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8248}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8248}
+{"cond": "ens", "params": {}, "seed": 8249}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8249}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8249}
+{"cond": "ens", "params": {}, "seed": 8250}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8250}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8250}
+{"cond": "ens", "params": {}, "seed": 8251}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8251}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8251}
+{"cond": "ens", "params": {}, "seed": 8252}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8252}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8252}
+{"cond": "ens", "params": {}, "seed": 8253}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8253}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8253}
+{"cond": "ens", "params": {}, "seed": 8254}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8254}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8254}
+{"cond": "ens", "params": {}, "seed": 8255}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8255}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8255}
+{"cond": "ens", "params": {}, "seed": 8256}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8256}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8256}
+{"cond": "ens", "params": {}, "seed": 8257}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8257}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8257}
+{"cond": "ens", "params": {}, "seed": 8258}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8258}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8258}
+{"cond": "ens", "params": {}, "seed": 8259}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8259}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8259}
+{"cond": "ens", "params": {}, "seed": 8260}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8260}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8260}
+{"cond": "ens", "params": {}, "seed": 8261}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8261}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8261}
+{"cond": "ens", "params": {}, "seed": 8262}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8262}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8262}
+{"cond": "ens", "params": {}, "seed": 8263}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8263}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8263}
+{"cond": "ens", "params": {}, "seed": 8264}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8264}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8264}
+{"cond": "ens", "params": {}, "seed": 8265}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8265}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8265}
+{"cond": "ens", "params": {}, "seed": 8266}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8266}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8266}
+{"cond": "ens", "params": {}, "seed": 8267}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8267}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8267}
+{"cond": "ens", "params": {}, "seed": 8268}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8268}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8268}
+{"cond": "ens", "params": {}, "seed": 8269}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8269}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8269}
+{"cond": "ens", "params": {}, "seed": 8270}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8270}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8270}
+{"cond": "ens", "params": {}, "seed": 8271}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8271}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8271}
+{"cond": "ens", "params": {}, "seed": 8272}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8272}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8272}
+{"cond": "ens", "params": {}, "seed": 8273}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8273}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8273}
+{"cond": "ens", "params": {}, "seed": 8274}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8274}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8274}
+{"cond": "ens", "params": {}, "seed": 8275}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8275}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8275}
+{"cond": "ens", "params": {}, "seed": 8276}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8276}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8276}
+{"cond": "ens", "params": {}, "seed": 8277}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8277}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8277}
+{"cond": "ens", "params": {}, "seed": 8278}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8278}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8278}
+{"cond": "ens", "params": {}, "seed": 8279}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8279}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8279}
+{"cond": "ens", "params": {}, "seed": 8280}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8280}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8280}
+{"cond": "ens", "params": {}, "seed": 8281}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8281}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8281}
+{"cond": "ens", "params": {}, "seed": 8282}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8282}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8282}
+{"cond": "ens", "params": {}, "seed": 8283}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8283}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8283}
+{"cond": "ens", "params": {}, "seed": 8284}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8284}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8284}
+{"cond": "ens", "params": {}, "seed": 8285}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8285}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8285}
+{"cond": "ens", "params": {}, "seed": 8286}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8286}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8286}
+{"cond": "ens", "params": {}, "seed": 8287}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8287}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8287}
+{"cond": "ens", "params": {}, "seed": 8288}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8288}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8288}
+{"cond": "ens", "params": {}, "seed": 8289}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8289}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8289}
+{"cond": "ens", "params": {}, "seed": 8290}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8290}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8290}
+{"cond": "ens", "params": {}, "seed": 8291}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8291}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8291}
+{"cond": "ens", "params": {}, "seed": 8292}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8292}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8292}
+{"cond": "ens", "params": {}, "seed": 8293}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8293}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8293}
+{"cond": "ens", "params": {}, "seed": 8294}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8294}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8294}
+{"cond": "ens", "params": {}, "seed": 8295}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8295}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8295}
+{"cond": "ens", "params": {}, "seed": 8296}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8296}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8296}
+{"cond": "ens", "params": {}, "seed": 8297}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8297}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8297}
+{"cond": "ens", "params": {}, "seed": 8298}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8298}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8298}
+{"cond": "ens", "params": {}, "seed": 8299}
+{"cond": "ens_te", "params": {"exec": "te"}, "seed": 8299}
+{"cond": "best", "params": {"exec": "te", "jam": true, "f_jam": 5.0, "jam_steps": 3, "back_m": 0.01, "jam_dz": 0.004, "grip_off_r": 0.1}, "seed": 8299}

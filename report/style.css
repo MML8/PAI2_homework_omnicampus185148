@@ -1,0 +1,15 @@
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+body { font-family: "Yu Gothic", "Meiryo", sans-serif; font-size: 10pt; line-height: 1.6; color: #222; max-width: none; }
+header h1.title { font-size: 17pt; color: #24406f; margin: 0 0 4pt; line-height: 1.35; }
+header p.subtitle { font-size: 11pt; color: #555; margin: 0 0 12pt; }
+h1 { font-size: 13pt; color: #24406f; border-bottom: 1.5pt solid #24406f; padding-bottom: 2pt; margin: 16pt 0 6pt; }
+h2 { font-size: 11pt; color: #24406f; margin: 12pt 0 4pt; }
+table { border-collapse: collapse; margin: 6pt 0; font-size: 9pt; width: 100%; page-break-inside: avoid; }
+th, td { border: 0.5pt solid #bbb; padding: 2pt 5pt; vertical-align: top; }
+th { background: #eef2f8; }
+figure { margin: 6pt 0; text-align: center; page-break-inside: avoid; }
+figure img { max-width: 100%; max-height: 72mm; }
+figcaption { font-size: 8pt; color: #666; }
+code { font-size: 8.5pt; }
+ul { padding-left: 16pt; margin: 3pt 0; }
+p { margin: 4pt 0; }
